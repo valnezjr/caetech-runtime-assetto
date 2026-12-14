@@ -1,8 +1,8 @@
 {
   "format": 1,
   "id": "caetech-runtime-assetto",
-  "version": "45f76ee84adbead86778a960c521ac5bc217b7b5435a0bf792f37dd00edf62e7",
-  "publishedAt": "2026-12-13T11:16:31.436Z",
+  "version": "2be801096da63245513f787c3e1149353e420763ba6182cd5b79e782c38b1c96",
+  "publishedAt": "2026-12-14T06:26:20.217Z",
   "minCSP": "0.2.8",
   "files": {
     "apps/lua/CaetechControls/reservation.lua": "60504089003368414165ca8b3cf34fb4aff534e2ee78dcd9f1a85c2ac9d9a8cb",
@@ -10,13 +10,13 @@
     "apps/lua/CaetechControls/server.lua": "3984d263a2059c230751d0a088fae7d046250d798e53f4a4a60144ef21ec5735",
     "apps/lua/CaetechControls/manifest.ini": "138fec315d229fed71d201484568c55a266c4e1a51b893d5882a97b3f6b58319",
     "apps/lua/CaetechControls/CaetechControls.lua": "f8e6eb8ede6b9da9a5a3dd83de4f25f8894f92e9aea5662199210dd2409172f7",
-    "apps/lua/CaetechControls/runtime/display.lua": "ed66c66f8c8565e2439f9cd5cb0984fb37d4b179e8bfc1d7fea43a47352bd4ff",
+    "apps/lua/CaetechControls/runtime/display.lua": "f88109d197727fa6c78230f36c196b129e2368d97396fe8d5d9377608dc75305",
     "apps/lua/CaetechControls/runtime/bridge.js": "ac823aeff81f00da37c7cfa3e5e014238ed5b4e10e6fb49c45a4f3ef1785751e",
     "apps/lua/CaetechControls/runtime/trip.js": "a17f73b03f8e3140c84d6e0ae2891d67f4592c1687e553f169c18875c0ae4d49"
   },
   "package": {
-    "url": "packages/caetech-runtime-45f76ee84adbead8.zip",
-    "sha256": "4c91e1a5fb2bcafcb2b5ae1549ca88cfe1548bf5b2b0d075e1e2af936e4a0074",
-    "size": 48142
+    "url": "packages/caetech-runtime-2be801096da63245.zip",
+    "sha256": "957af639cba2c07c48ccf0f59866477e1854502fe9b0e3e301faa57807d1ce58",
+    "size": 48342
   }
 }

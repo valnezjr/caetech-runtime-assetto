@@ -1,5 +1,12 @@
 # Histórico da distribuição
 
+## 14/12/2026 — Telemetria sem fila de mensagens
+
+- Base publicada: af23421. Build 2be801096da63245513f787c3e1149353e420763ba6182cd5b79e782c38b1c96.
+- Mantém uma mensagem pendente por tela e envia os dados atuais após resposta, preservando tempo acumulado de viagem/consumo.
+- Oito arquivos gerados pelo builder; checksums conferidos. Suíte do projeto: 69 testes aprovados. Sem nova medição em pista.
+- Atualize pelo Toolkit com jogo fechado e recarregue a sessão. CSP 0.2.8+; canais do Toolkit e Runtime permanecem separados.
+
 ## 13/12/2026 — canal inicial do Caetech Runtime
 
 - Pacote publicado no commit 69fb6be: build 45f76ee84adbead86778a960c521ac5bc217b7b5435a0bf792f37dd00edf62e7, com oito arquivos e 48.142 bytes.
