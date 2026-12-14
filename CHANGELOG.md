@@ -2,6 +2,7 @@
 
 ## 14/12/2026 — Telemetria sem fila de mensagens
 
+- Commit da distribuição: 8786ab5; publicação de 14/12/2026.
 - Base publicada: af23421. Build 2be801096da63245513f787c3e1149353e420763ba6182cd5b79e782c38b1c96.
 - Mantém uma mensagem pendente por tela e envia os dados atuais após resposta, preservando tempo acumulado de viagem/consumo.
 - Oito arquivos gerados pelo builder; checksums conferidos. Suíte do projeto: 69 testes aprovados. Sem nova medição em pista.
